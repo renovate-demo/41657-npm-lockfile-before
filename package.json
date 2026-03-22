@@ -1,0 +1,7 @@
+{
+  "name": "test-renovate-cooldown",
+  "version": "1.0.0",
+  "dependencies": {
+    "vite": "^7.3.0"
+  }
+}
